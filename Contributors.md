@@ -112,6 +112,7 @@
 - [Cooper Li](https://github.com/CooperLi1)
 - [Mohammad Farooq Shaikh](https://github.com/mo-farooq)
 - [Mohammed Muzammil Nihal](https://github.com/MdMuzammilNihal)
+- [Hardik Kp Khurana](https://github.com/hardik201999)
 - [Aditi Badkur](https://github.com/aditibadkur)
 - [Vasistha_yadav](git switch -c your-new-branch-name)
 - [PHT](https://github.com/CodeByPyaeHan)
